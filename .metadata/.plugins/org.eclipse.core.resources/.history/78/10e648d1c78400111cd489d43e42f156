@@ -1,0 +1,15 @@
+package day2;
+import java.util.Scanner;
+public class ConditionalStatement {
+
+	Scanner sc = new Scanner(System.in);
+	void ageValidationForVoting() {
+		int age = sc.nextInt();
+		String nationality = sc.next();
+	}
+	public static void main(String[] args) {
+		
+
+	}
+
+}

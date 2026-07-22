@@ -1,0 +1,9 @@
+package demo;
+
+public class Student {
+	String name = "Raj";
+	int age = 21;
+	char grade = 'A';
+	float percentage = 66.67f
+
+}

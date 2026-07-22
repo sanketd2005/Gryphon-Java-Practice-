@@ -1,0 +1,11 @@
+package day1;
+
+public class Result {
+
+	public static void main(String[] args) {
+		Hello a = new Hello();
+		a.add(10, 100);
+		a.multiply(12, 5);
+	}
+
+}

@@ -1,0 +1,16 @@
+Poly -> many
+morphism -> Forms
+
+Types : 
+    1. Compile time / (static binding) / method overloading
+        - same method name with different parameters
+    2. Run time  / (dynamic binding) / method overriding
+        - same method name with same parameters
+        - requires inheritance
+        - child class defies the parent class method as per use case
+
+
+final keyword:
+    - final variables cannot redeclared
+    - final method cannot be overriden
+    - final class cannot be extended

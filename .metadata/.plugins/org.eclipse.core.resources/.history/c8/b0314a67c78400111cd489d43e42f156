@@ -1,0 +1,14 @@
+package day2;
+
+public class ConditionalStatement {
+
+	Scammer sc = new Scammer(System.in);
+	void ageValidationForVoting() {
+		int age
+	}
+	public static void main(String[] args) {
+		
+
+	}
+
+}

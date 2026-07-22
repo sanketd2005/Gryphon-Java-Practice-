@@ -1,0 +1,17 @@
+package day2;
+
+public class LoopingStatement {
+
+	void egWhile() {
+		int speed = 50;
+		while(speed < 60) {
+			speed += 4;
+			
+		}
+		System.out.println(speed);
+	}
+	
+	void goodMorning(int n) {
+		
+	}
+}

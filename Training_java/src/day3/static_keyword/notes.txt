@@ -1,0 +1,6 @@
+static keyword in java:
+    - used for memory management
+    - a single copy storage
+    - belongs to the class itself rather than the instance of the class, 
+      As soon as the class loads it gets memory unlike non static members
+      
