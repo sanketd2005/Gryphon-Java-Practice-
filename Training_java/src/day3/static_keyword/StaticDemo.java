@@ -10,6 +10,6 @@ public class StaticDemo {
 
     void m2() {
         System.out.println("Here is a non-static method (m2)");
-
+        m1();
     }
 }

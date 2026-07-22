@@ -1,0 +1,14 @@
+Constructor:
+    - a special member function 
+    - invokes when the object is instantiated
+    - it's intended to instantiate data members 
+    - named as same class name 
+    - it does not have any return type
+    - eg. class ABC{
+        ABC()
+    }
+
+Types: 
+    1. default 
+    2. parameterized
+    3. copy
